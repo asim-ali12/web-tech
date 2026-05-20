@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPulse - Archive</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+ 
+
+    <nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#techpulse-nav">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="index.html">TechPulse</a>
+        </div>
+        <div class="collapse navbar-collapse" id="techpulse-nav">
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="article.html">Article</a></li>
+                <li><a href="archive.html">Archive</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+   <div class="container" style="margin-top: 80px;">
+    <h2 style="color: var(--text-primary); border-left: 4px solid var(--accent-color); padding-left: 10px; margin-bottom: 30px;">Article Archive</h2>
+
+    <div class="archive-search">
+        <input type="text" id="searchInput" class="form-control" placeholder="Search articles...">
+    </div>
+
+    <div class="table-responsive">
+        <table class="table archive-table">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Author</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="archiveTable">
+                <tr>
+                    <td><a href="article.html">The Future of Artificial Intelligence</a></td>
+                    <td><span class="badge-category">AI</span></td>
+                    <td>John Smith</td>
+                    <td>April 20, 2026</td>
+                </tr>
+                <tr>
+                    <td><a href="article.html">Cybersecurity Threats in 2026</a></td>
+                    <td><span class="badge-category">Cybersecurity</span></td>
+                    <td>Sarah Johnson</td>
+                    <td>April 18, 2026</td>
+                </tr>
+                <tr>
+                    <td><a href="article.html">Top Gadgets of the Year</a></td>
+                    <td><span class="badge-category">Gadgets</span></td>
+                    <td>Mike Lee</td>
+                    <td>April 15, 2026</td>
+                </tr>
+                <tr>
+                    <td><a href="article.html">Machine Learning Breakthroughs</a></td>
+                    <td><span class="badge-category">AI</span></td>
+                    <td>John Smith</td>
+                    <td>April 12, 2026</td>
+                </tr>
+                <tr>
+                    <td><a href="article.html">How to Protect Your Data Online</a></td>
+                    <td><span class="badge-category">Cybersecurity</span></td>
+                    <td>Sarah Johnson</td>
+                    <td>April 10, 2026</td>
+                </tr>
+                <tr>
+                    <td><a href="article.html">Smart Home Devices Worth Buying</a></td>
+                    <td><span class="badge-category">Gadgets</span></td>
+                    <td>Mike Lee</td>
+                    <td>April 8, 2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <nav>
+        <ul class="pagination archive-pagination">
+            <li class="disabled"><a href="#">&laquo;</a></li>
+            <li class="active"><a href="#">1</a></li>
+            <li><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">&raquo;</a></li>
+        </ul>
+    </nav>
+
+</div>
+
+ <footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h4>TechPulse</h4>
+                <p>Your daily source for the latest in technology news, reviews and insights.</p>
+            </div>
+            <div class="col-md-4">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="archive.html">Archive</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="categories.html">Artificial Intelligence</a></li>
+                    <li><a href="categories.html">Cybersecurity</a></li>
+                    <li><a href="categories.html">Gadgets</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <p class="footer-copy">&copy; 2026 TechPulse. All Rights Reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+</body>
+</html>

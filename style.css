@@ -1,0 +1,419 @@
+:root {
+    --bg-color:      #0d1b2a;
+    --surface-color: #1b2e45;
+    --accent-color:  #00c8ff;
+    --text-primary:  #f0f4f8;
+    --text-muted:    #8ca0b3;
+    --navbar-bg:     #ffffff;
+    --border-color:  #1e3a52;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-default {
+    background-color: var(--navbar-bg);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.navbar-brand {
+    color: var(--accent-color) !important;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: var(--bg-color);
+    font-weight: 500;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+    color: var(--accent-color);
+}
+
+
+.carousel {
+    margin-top: 50px;
+}
+
+.carousel img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(13, 27, 42, 0.7);
+    padding: 20px;
+    border-radius: 5px;
+    border-left: 4px solid var(--accent-color);
+}
+
+.carousel-caption h2 {
+    color: var(--text-primary);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.carousel-caption .btn-primary {
+    background-color: var(--accent-color);
+    border: none;
+    color: var(--bg-color);
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.carousel-caption .btn-primary:hover {
+    background-color: var(--text-primary);
+    color: var(--bg-color);
+}
+
+
+.card-article {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease;
+}
+
+.card-article:hover {
+    transform: translateY(-5px);
+}
+
+.card-article img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-article .card-body {
+    padding: 15px;
+}
+
+.card-article h4 {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.card-article p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.badge-category {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.article-date {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.cta-section {
+    background-color: var(--surface-color);
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding: 60px 0;
+    margin-top: 20px;
+}
+
+.cta-section h2 {
+    color: var(--text-primary);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.cta-section p {
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.btn-cta {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.btn-cta:hover {
+    background-color: var(--text-primary);
+    color: var(--bg-color);
+}
+
+.btn-cta-outline {
+    background-color: transparent;
+    color: var(--accent-color);
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 4px;
+    border: 2px solid var(--accent-color);
+}
+
+.btn-cta-outline:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+
+footer {
+    background-color: var(--surface-color);
+    border-top: 2px solid var(--accent-color);
+    padding: 40px 0 20px 0;
+    margin-top: 40px;
+}
+
+footer h4 {
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+}
+
+footer ul li a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer ul li a:hover {
+    color: var(--accent-color);
+}
+
+.footer-copy {
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    margin-top: 20px;
+    color: var(--text-muted);
+}
+
+.categories-tabs {
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.categories-tabs > li > a {
+    color: var(--text-muted);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px 4px 0 0;
+    margin-right: 5px;
+    font-weight: 600;
+}
+
+.categories-tabs > li > a:hover {
+    color: var(--accent-color);
+    background-color: var(--surface-color);
+    border-color: var(--accent-color);
+}
+
+.categories-tabs > li.active > a {
+    color: var(--bg-color);
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+
+.article-featured-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.article-header {
+    margin-bottom: 25px;
+}
+
+.article-title {
+    color: var(--text-primary);
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.article-meta {
+    color: var(--text-muted);
+    font-size: 14px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 15px;
+}
+
+.article-body p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.article-body h3 {
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.related-title {
+    color: var(--accent-color);
+    font-weight: 700;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.related-articles .card-article {
+    margin-bottom: 20px;
+}
+
+
+.archive-search {
+    margin-bottom: 25px;
+}
+
+.archive-search .form-control {
+    background-color: var(--surface-color) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.archive-search .form-control:focus {
+    border-color: var(--accent-color) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(0, 200, 255, 0.2) !important;
+    background-color: var(--surface-color) !important;
+}
+
+.archive-table {
+    background-color: var(--surface-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.archive-table thead tr {
+    background-color: var(--accent-color);
+}
+
+.archive-table thead tr th {
+    color: var(--bg-color);
+    font-weight: 700;
+    border: none;
+    padding: 12px 15px;
+}
+
+.archive-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.archive-table tbody tr:hover {
+    background-color: var(--bg-color);
+}
+
+.archive-table tbody tr td {
+    color: var(--text-muted);
+    padding: 12px 15px;
+    border: none;
+    vertical-align: middle;
+}
+
+.archive-table tbody tr td a {
+    color: var(--text-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.archive-table tbody tr td a:hover {
+    color: var(--accent-color);
+}
+
+.archive-pagination {
+    margin-top: 25px;
+}
+
+.archive-pagination li a {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.archive-pagination li a:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border-color: var(--accent-color);
+}
+
+.archive-pagination li.active a {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+
+.contact-form-box {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.contact-label {
+    color: var(--text-primary);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-input {
+    background-color: var(--bg-color) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 4px;
+}
+
+.contact-input:focus {
+    border-color: var(--accent-color) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(0, 200, 255, 0.2) !important;
+    background-color: var(--bg-color) !important;
+}
+
+.contact-input::placeholder {
+    color: var(--text-muted);
+}
